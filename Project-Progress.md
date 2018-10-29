@@ -32,12 +32,13 @@ I'll use this wiki page to note the progressing my findings and not my progress.
 ##### Analysis
 * Example data: `'1e60330e': ['780A5B', 41.3154, -75.8391, 110, 29025, 473, '1120', 'F-KMUI1', 'B77W', 'B-KQK', 1540830179, 'HKG', 'JFK', 'CX830', 0, -1856, 'CPA830', 0, 'CPA']`
   * Unique key for every flights information array
-    * 780A5B: ICAO 24-bit Aircraft Address
-    * **HKG: Departure airport**
-    * **JFK: Arrival airport**
-    * B77W: Aircraft model=Boeing 777-300ER
-    * CPA830: Flight NO.
-    * **CPA: Airline ICAO**
+    * [0]780A5B: ICAO 24-bit Aircraft Address
+    * [8]B77W: Aircraft model=Boeing 777-300ER
+    * [11]**HKG: Departure airport**
+    * [12]**JFK: Arrival airport**
+    * [13]CX830: Flight NO. in IATA
+    * [16]CPA830: Flight NO. in ICAO
+    * [18]**CPA: Airline ICAO**
 
 ### Other commits
 * Add .gitignore: [4423e92](https://github.com/charles-hsiao/python-flightradar/commit/4423e92808f9c91b6c47a228049865e449bc89da)

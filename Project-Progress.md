@@ -8,6 +8,7 @@ I'll use this wiki page to note the progressing my findings and not my progress.
   * [flightradar24](https://github.com/mkorkmaz/flightradar24)
   * [line-of-flights](https://github.com/mkorkmaz/line-of-flights)
   * [pyflightdata](https://github.com/supercoderz/pyflightdata)
+* Decide to use: [flightradar24](https://github.com/mkorkmaz/flightradar24)
 
 ### Main commits
 * Get flights list: [19d2219](https://github.com/charles-hsiao/python-flightradar/commit/19d221916af48cffb94669341f43955c67faeae4)

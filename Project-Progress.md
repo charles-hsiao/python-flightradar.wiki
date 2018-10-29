@@ -5,9 +5,9 @@ I'll use this wiki page to note the progressing my findings and not my progress.
 ## Report 1 - 2018/10/17~31
 ### Summary
 * Survey Data Source to get the data of [https://www.flightradar24.com/](https://www.flightradar24.com/) 
-  * [flightradar24] (https://github.com/mkorkmaz/flightradar24)
-  * [line-of-flights] (https://github.com/mkorkmaz/line-of-flights)
-  * [pyflightdata] (https://github.com/supercoderz/pyflightdata)
+  * [flightradar24](https://github.com/mkorkmaz/flightradar24)
+  * [line-of-flights](https://github.com/mkorkmaz/line-of-flights)
+  * [pyflightdata](https://github.com/supercoderz/pyflightdata)
 
 ### Main commits
 * Get flights list: [19d2219](https://github.com/charles-hsiao/python-flightradar/commit/19d221916af48cffb94669341f43955c67faeae4)

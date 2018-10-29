@@ -22,8 +22,8 @@ I'll use this wiki page to note the progressing my findings and not my progress.
 #### Analysis
 * Example data: `{'Name': '40-Mile Air', 'Code': 'Q5', 'ICAO': 'MLA'}`
   * Name: Airline name
-  * Code: Airline's IATA ([International Civil Aviation Organisation](https://en.wikipedia.org/wiki/International_Air_Transport_Association)) code
-  * ICAO: Airline's ICAO code
+  * Code: Airline's IATA ([International Air Transport Association](https://en.wikipedia.org/wiki/International_Air_Transport_Association)) code
+  * ICAO: Airline's ICAO([International Civil Aviation Organisation](https://en.wikipedia.org/wiki/International_Civil_Aviation_Organization)) code
 
 ### Other commits
 * Add .gitignore: [4423e92](https://github.com/charles-hsiao/python-flightradar/commit/4423e92808f9c91b6c47a228049865e449bc89da)

@@ -22,7 +22,7 @@ I'll use this wiki page to note the progressing my findings and not my progress.
 #### Analysis
 * Example data: `{'Name': '40-Mile Air', 'Code': 'Q5', 'ICAO': 'MLA'}`
   * Name: Airline name
-  * Code: Airline's IATA code
+  * Code: Airline's IATA ([International Civil Aviation Organisation](https://en.wikipedia.org/wiki/International_Air_Transport_Association)) code
   * ICAO: Airline's ICAO code
 
 ### Other commits

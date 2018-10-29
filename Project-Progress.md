@@ -5,11 +5,14 @@ I'll use this wiki page to note the progressing my findings and not my progress.
 ## Report 1 - 2018/10/17~31
 ### Summary
 * Target: Find good ways to do data crawler of [https://www.flightradar24.com/](https://www.flightradar24.com/)
+* Language: Python
 * Survey Data Source to get the data of [https://www.flightradar24.com/](https://www.flightradar24.com/) 
   * [flightradar24](https://github.com/mkorkmaz/flightradar24) <-- Bingo!
   * [line-of-flights](https://github.com/mkorkmaz/line-of-flights)
   * [pyflightdata](https://github.com/supercoderz/pyflightdata)
-* Decide to use: [flightradar24](https://github.com/mkorkmaz/flightradar24)
+* Python package: [flightradar24](https://pypi.org/project/flightradar24/)
+* Installation: `pip install flightradar24`
+* Try to get some flights information through flightradar24 package
 
 ### Main commits
 * Get flights list: [19d2219](https://github.com/charles-hsiao/python-flightradar/commit/19d221916af48cffb94669341f43955c67faeae4)

@@ -1,12 +1,12 @@
-# This project use Python package: [flightradar24](https://pypi.org/project/flightradar24/)
+## This project use Python package: [flightradar24](https://pypi.org/project/flightradar24/)
 
-# Version
+## Version
 ```
 python3
 ```
 
-# Installation: 
+## Installation: 
 ```pip install flightradar24```
 
-# Import
+## Import
 ```import flightradar24```

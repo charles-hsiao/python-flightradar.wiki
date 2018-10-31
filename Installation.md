@@ -10,7 +10,7 @@ Python 3.6.1
 1. Install Python 3: [Official Site](https://www.python.org/downloads/)
 2. Install flightrader
 ```
-pip install flightradar24
+pip3 install flightradar24
 ```
 
 ## Import package

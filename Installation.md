@@ -12,6 +12,14 @@ Python 3.6.1
 ```
 pip3 install flightradar24
 ```
+3. Install requests
+```
+pip3 install requests
+```
+4. Install lxml
+```
+pip3 install lxml
+```
 
 ## Import package
 ```
